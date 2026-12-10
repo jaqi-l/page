@@ -59,8 +59,8 @@ footer: true
 
 <script setup>
 import { ref, onMounted, onUnmounted } from 'vue'
-import navListData from './public/navList.json'
-import proverbsData from './public/proverbs.json'
+import navListData from './data/navList.json'
+import proverbsData from './data/proverbs.json'
 
 const searcherList = ref([
     {

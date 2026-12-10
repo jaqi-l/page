@@ -6,7 +6,7 @@ outline: false
 
 <script setup>
 import { ref, computed } from 'vue'
-import proverbsData from './public/proverbs.json'
+import proverbsData from './data/proverbs.json'
 
 const groups = ref(proverbsData)
 const keyword = ref('')
